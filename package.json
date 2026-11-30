@@ -1,0 +1,10 @@
+{
+  "name": "pi-nix-overlays",
+  "version": "0.1.0",
+  "description": "Pi skill: patch any package once with a Nix overlay, prove it, and schedule its backout.",
+  "keywords": ["pi-package", "nix", "nixos", "overlay"],
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
