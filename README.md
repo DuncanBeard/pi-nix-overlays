@@ -16,7 +16,7 @@ Based on Geoffrey Huntley's [the world hasn't figured out yet that you can liter
 ## Install
 
 ```sh
-pi install git:github.com/<you>/pi-nix-overlays
+pi install git:github.com/DuncanBeard/pi-nix-overlays
 # or, from a local checkout
 pi install ./pi-nix-overlays
 ```
