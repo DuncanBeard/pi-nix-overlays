@@ -32,3 +32,7 @@ skills/nix-overlays/
     ├── consumers.md               # flake, NixOS, devenv, VM test, docker wiring
     └── backout-reminder.md        # AGENTS.md reminder template + real example
 ```
+
+## Publishing
+
+To release to npm so the package appears in the [pi package gallery](https://pi.dev/packages), see [PUBLISHING.md](PUBLISHING.md).

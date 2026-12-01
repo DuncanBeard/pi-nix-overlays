@@ -4,6 +4,16 @@
   "description": "Pi skill: patch any package once with a Nix overlay, prove it, and schedule its backout.",
   "keywords": ["pi-package", "nix", "nixos", "overlay"],
   "license": "MIT",
+  "author": "Duncan Beard",
+  "homepage": "https://github.com/DuncanBeard/pi-nix-overlays#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DuncanBeard/pi-nix-overlays.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DuncanBeard/pi-nix-overlays/issues"
+  },
+  "files": ["skills"],
   "pi": {
     "skills": ["./skills"]
   }
